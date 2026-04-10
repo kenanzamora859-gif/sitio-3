@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, rgb(62, 62, 62), rgb(35, 35, 35), rgb(42, 42, 42));
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.95);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ff7b00;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    color: #407658;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #528155;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    color: #ccc;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-icons i:hover {
+    color: #ff8c00;
+}
+
+.hero {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    background: url(https://static.vecteezy.com/system/resources/thumbnails/039/070/565/small/collage-a-set-of-food-dishes-and-drinks-assortment-of-prepared-dishes-in-plates-photo.jpg) no-repeat center/cover;;
+}
+
+.hero h1 {
+    text-shadow: 0 0 2px #444444, 0 0 8px #a1a1a1, 0 0 8px #ffffff;
+    font-size: 54px;
+    color: #313131;
+}
+
+.hero p {
+    text-shadow: 0 0 2px #47653b, 0 0 8px #26422c, 0 0 8px #ffffff;
+    font-size: 20.8px;
+    color: #ffffff;
+}
+
+.receta-destacada {
+    padding: 50px 5%;
+}
+
+.receta-destac-contenido {
+    background: linear-gradient(135deg, #1a472a 0%, #0d2415 100%);
+    border: 2px solid #22b14c;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    transition: 0.4s;
+    position: relative;
+    min-height: 350px;
+}
+
+.receta-destac-info {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.receta-destac-info h2 {
+    font-size: 24px;
+    color: #22b14c;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.receta-destac-info h3 {
+    font-size: 40px;
+    color: #ffffff;
+}
+
+.receta-destac-info p {
+    font-size: 17.6px;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+.receta-destac-info button {
+    align-self: flex-start;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #22b14c, #107c3e);
+    border: none;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.4s;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.receta-destac-info button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(34, 177, 76, 0.4);
+}
+
+.receta-destac-imagen {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.receta-destac-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+section {
+    padding: 50px 5%;
+}
+
+h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+    color: #ff8c00;
+    border-bottom: 2px solid #ff8c00;
+    padding-bottom: 15px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.card {
+    flex: 0 5 calc(25% - 15px);
+    background: rgba(40, 40, 40, 0.9);
+    border: 3px solid #588362;
+    border-radius: 40px;
+    overflow: hidden;
+    transition: 0.4s;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #ffffff;
+    box-shadow: 0 5px 15px rgba(255, 140, 0, 0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 15px;
+    font-size: 19.2px;
+    color: #fff;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card p {
+    padding: 0 15px 15px 15px;
+    font-size: 14.4px;
+    color: #8f8f8f;
+}
+
+.bebidas {
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.5), rgba(20, 20, 20, 0.5));
+}
+
+.bebida {
+    flex: 0 1 calc(25% - 15px);
+    background: rgba(50, 50, 50, 0.9);
+    border: 3px solid #498a60;
+    border-radius: 40px;
+    overflow: hidden;
+    transition: 0.4s;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.bebida:hover {
+    transform: translateY(-10px);
+    border-color: #ffffff;
+    box-shadow: 0 5px 15px rgba(230, 230, 230, 0.3);
+}
+
+.bebida img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.bebida h3 {
+    padding: 15px;
+    font-size: 19.2px;
+    color: #fff;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bebida p {
+    padding: 0 15px 15px 15px;
+    font-size: 14.4px;
+    color: #95969b;
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.95);
+    padding: 30px 5%;
+    text-align: center;
+    border-top: 2px solid #ff8c00;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer p {
+    font-size: 15.2px;
+    color: #ccc;
+}
+
+footer i {
+    color: #ff0000;
+}
+
+.bi-star-fill{
+    color: rgb(255, 217, 0);
+}
+
+.card .bi-star-fill, .bebida .bi-star-fill{
+    color: rgb(90, 123, 90);
+}
+
+
+.user .fa-user{
+    color: rgb(207, 207, 207);
+}
